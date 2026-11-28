@@ -1,4 +1,4 @@
-## Anomalous Cellular Data Toggle Behavior and Unexpected Roaming Status Update
+## Anomalous Cellular Data Toggle Behavior and Roaming Status Update
 
 **Combined Anomalous Behavior**
 
