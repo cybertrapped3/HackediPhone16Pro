@@ -1,6 +1,6 @@
 ## EXHIBIT 2025-04-27_04-43-45 - B through S
 
-| Comparative Visual Analysis of the Same Process Across Three Screen Recordings |  |  |
+||| Comparative Visual Analysis of the Same Process Across Three Screen Recordings |
 | --- | --- | --- |
 | **2025-04-27_05-34-42**<br>**Notes App not Own Status Bar** | **2025-04-27_04-43-45**<br>**Notes App with Own Status Bar** | **2025-04-29_09-47-00**<br>**Notes App with Own Status Bar** |
 | **B -** Capture_2025-04-27_05-34-42_00-03-16_535_FRAME-11786.png<br><img src="https://github.com/cybertrapped3/HackediPhone16Pro/blob/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image002.png" size="250" /> | **C -** Capture_2025-04-27_04-43-45_00-00-08_704_FRAME-521.png<br><img src="https://github.com/cybertrapped3/HackediPhone16Pro/blob/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image004.png" size="250" /> | **D -** Capture_2025-04-29_09-47-00_00-00-36_769_FRAME-2205.png<br><img src="https://github.com/cybertrapped3/HackediPhone16Pro/blob/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image006.png" size="250" /> |
