@@ -1,25 +1,11 @@
-## Anomalous Cellular Data Toggle Behavior and Roaming Status Update
+## EXHIBIT 2025-04-27_04-43-45 � B through S
 
-**Combined Anomalous Behavior**
-
-Considered together, these two events constitute an anomalous sequence of interface behavior:
-
-The "Cellular Data" toggle exhibits a brief, rightward movement suggestive of an attempted activation, but subsequently returns to its original Off position without retaining the On state.
-Almost simultaneously, the "Cellular Data Options" status changes from blank to "Roaming On."
-
-The juxtaposition of these events is noteworthy because the Cellular Data control visually returns to its original Off state, while the associated options menu independently displays a newly established "Roaming On" status.
-
-This creates an apparent inconsistency between the displayed state of the primary Cellular Data control and the accompanying roaming-status information. The observed behavior warrants further examination to determine whether it reflects an interface-rendering anomaly, an asynchronous configuration-state update, or another underlying system behavior.
-
-### [00:05:58.010] Cellular Data – Transient Toggle Movement Without a Persistent State Change
-
-<img src="https://github.com/cybertrapped3/HackediPhone16Pro/blob/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/Capture_2025-04-27_04-43-45%20-%20Cellular%20Settings%20Cellular%20Data%20Anomalous%20Quasi%20Toggle.png" alt="Cellular Data – Transient Toggle Movement Without a Persistent State Change: timestamp 00:05:58.010" width="300">
-
-The "Cellular Data" toggle switch exhibits an anomalous, transient movement toward the right, visually resembling an attempt to transition from the Off position to the On position. However, the switch does not complete or retain this state transition. Instead, it subsequently returns to its original left-hand position, indicating that Cellular Data remains visually configured as Off.
-
-### [00:05:58.043] Cellular Data Options – Unexpected Status Change
-
-<img src="https://github.com/cybertrapped3/HackediPhone16Pro/blob/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/Capture_2025-04-27_04-43-45%20-%20Cellular%20Settings%20Cellular%20Data%20Options%20change%20to%20Roaming%20On.png" alt="Cellular Data Options – Unexpected Status Change: timestamp 00:05:58.043" width="300">
-
-At timestamp 00:05:58.043, the "Cellular Data Options" menu item undergoes a separate, observable change in its displayed status. Previously blank, the status field updates to display "Roaming On."
-
+| Comparative Visual Analysis of the Same Process Across Three Screen Recordings |  |  |
+| --- | --- | --- |
+| **2025-04-27_05-34-42**<br>**Notes App not Own Status Bar** | **2025-04-27_04-43-45**<br>**Notes App with Own Status Bar** | **2025-04-29_09-47-00**<br>**Notes App with Own Status Bar** |
+| **B -** Capture_2025-04-27_05-34-42_00-03-16_535_FRAME-11786.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image002.png) | **C -** Capture_2025-04-27_04-43-45_00-00-08_704_FRAME-521.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image004.png) | **D -** Capture_2025-04-29_09-47-00_00-00-36_769_FRAME-2205.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image006.png) |
+| **E -** Capture_2025-04-27_05-34-42_00-03-16_700_FRAME-11796.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image008.png) | **F -** Capture_2025-04-27_04-43-45_00-00-08_851_FRAME_530.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image010.png) | **G -** Capture_2025-04-29_09-47-00_00-00-36_934_FRAME-2214.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image012.png) |
+| **H -** Capture_2025-04-27_05-34-42_00-03-16_766_FRAME-11800.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image014.png) | **I -** Capture_2025-04-27_04-43-45_00-00-08_950_FRAME_536.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image016.png) | **J -** Capture_2025-04-29_09-47-00_00-00-37_000_FRAME-2218.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image018.png) |
+| **K -** Capture_2025-04-27_05-34-42_00-03-16_872_FRAME-11806.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image020.png) | **L -** Capture_2025-04-27_04-43-45_00-00-09_049_FRAME-542.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image022.png) | **M -** Capture_2025-04-29_09-47-00_00-00-37_099_FRAME-2224.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image024.png) |
+| **N -** Capture_2025-04-27_05-34-42_00-03-16_905_FRAME-11808.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image026.png) | **O -** Capture_2025-04-27_04-43-45_00-00-09_082_FRAME-544.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image028.png) | **P -** Capture_2025-04-29_09-47-00_00-00-37_165_FRAME-2228.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image030.png) |
+| **Q -** Capture_2025-04-27_05-34-42_00-03-16_938_FRAME-11810.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image032.png) | **R -** Capture_2025-04-27_04-43-45_00-00-09_115_FRAME-546.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image034.png) | **S -** Capture_2025-04-29_09-47-00_00-00-37_198_FRAME-2230.png<br>![](https://github.com/cybertrapped3/HackediPhone16Pro/tree/main/SCREENSHOTS/2025-04-27_04-43-45/Cellular%20Settings%20Cellular%20Data%20Anomaly/B-S/image036.png) |
