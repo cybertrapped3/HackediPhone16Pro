@@ -1,4 +1,4 @@
-## EXHIBIT 2025-04-27_04-43-45 � T through W
+## EXHIBIT 2025-04-27_04-43-45 - T through W
 
 | **Frame-Level Analysis of an Anomalous Cellular Settings Event** |  |  |
 | --- | --- | --- |
