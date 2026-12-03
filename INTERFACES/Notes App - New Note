@@ -22,3 +22,12 @@ o	Handwriting / Markup: A circular icon containing the tip of a writing instrume
 o	Virtual Keyboard: 
 	Occupying the bottom portion of the display, the standard iPhone virtual keyboard is visible and ready for text input. It is positioned directly beneath the Notes editing toolbar, allowing the user to begin entering content into the blank note.
 	The keyboard completes the note-editing interface and indicates that the application is currently in text-entry mode.
+ALTERNATIVE OF NO VIRTUAL KEYBOARD:
+As the virtual keyboard is sliding down out of view, the editing toolbars are no longer visible.
+[00:0x:xx.xxx] Editing tool icons are displayed in the bottom of the screen across the width of the interface. 
+•	These include: 
+o	Turn to List: Provides options for creating and formatting lists.
+o	Insert Attachment: Provides access to attachment and insertion options.
+o	Handwriting / Markup: A circular icon containing the tip of a writing instrument, providing access to handwriting and drawing tools.
+o	Edit Note
+
