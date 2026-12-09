@@ -1,3 +1,25 @@
+EXHIBIT 2025-04-27_04-43-45 - A
+FILE NAME
+2025-04-27_04-43-45_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-43-45_1.MP4
+MEDIA TYPE
+Video
+DATE AND TIME
+04/27/2025 04:43:45
+FILE SHA256
+78c4c9d48e0775e02a081e5ab5c596c1c917a4858aa4a563eb22e7bd723c6e14
+PURPOSE
+This screen recording is included to document and preserve several instances of anomalous and inconsistent user-interface behavior observed during the operation of the iPhone. In particular, the recording captures the following:
+1.	Inconsistent Status Bar Rendering During Application Launch
+At timestamp 00:00:08.704, the Notes application opens without displaying a separate, application-level status bar. This is noteworthy because other screen recordings document instances in which the Notes application displays its own status bar, while other applications exhibit varying status-bar configurations, including the simultaneous appearance of two status bars.
+EXHIBIT 2025-04-27_04-43-45 – B through V document these variations across different recordings and application launches, providing comparative examples of the behavior observed. They are included to illustrate the inconsistency in how the status bar is rendered, particularly the differing behavior of the Notes application across separate recordings.
+2.	Transient Cellular Settings Interface Anomaly
+The recording also captures a brief and otherwise easily overlooked change in the Cellular settings interface, beginning at timestamp 00:05:57.995.
+During this sequence, the position of the "Cellular Data" toggle appears to shift slightly from left to right. Immediately thereafter, the value displayed for the setting directly below it, "Cellular Data Options," changes from displaying no value to displaying "Roaming On."
+Because these changes occur over a very brief sequence of frames, EXHIBIT 2025-04-27_04-43-45 – W through AA provide a closer examination. The screenshots consist of contiguous frames taken directly from the recording and are intended to make the precise sequence and timing of the observed interface changes more readily discernible.
+3.	Combined Significance of the Observed Interface Anomalies
+Considered together, the foregoing observations document two distinct forms of inconsistent interface behavior within the same screen recording: variations in status-bar rendering during application launches and a transient change in the displayed state of the Cellular settings interface.
+The recording and accompanying extracted screenshots are included to preserve these observations, facilitate independent examination, and provide a basis for comparison with the behavior documented in other recordings.
+DESCRIPTION
 [00:00:00.000] The screen recording starts with the Control Center Interface on view.
 The interface occupies substantially the entire display and consists of a status area at the top of the display, multiple grouped system controls and indicators arranged in a grid, and a vertical column of interface icons positioned along the right edge of the display.
 Status Area
