@@ -1,0 +1,137 @@
+[00:00:00.000]  The Control Center is in view. It is showing the media player, but no media is playing. 
+
+The interface shows the Verizon network type as LTE. To its left, the signal strength icon shows two bars solid white and the other two gray. On the left side, the battery level appears at 39 percent.
+[00:00:00.868] The Status bar's time and silence icon looked jumbled. 
+SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-00-00_868 - Status Bar Left Side Garbled Start.png"
+[00:00:01.110]  I swiped the Control Center up out of view. 
+
+The Status bar's time and silence icon looked jumbled. Two of these are displayed but on different locations and of different sizes (SCREESHOT: Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-00-01_110 - status bar time twice different sizes jumbled.png)
+[00:00:01.495] SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-00-01_495 - Status Bar Left Side Garbled Last Frame.png"
+[00:00:01.528] SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-00-01_528 - Status Bar Left Side Ungarbled First Frame.png"
+[00:00:01.572]  After the Status bar appeared as normal, from left to right, it showed the time 4:51, with the silence icon to the right. A red circle inside the dynamic island (which indicates the screen recorder is in use). Further to the right, the signal strength icon showed two black bars and the other two gray. Next to it, the network type as LTE. Farthest  to the right, the last icon, the battery charge level, partially filled with the number 39 inside of it. 
+
+The interface on view, is the prompt "Apple Account. Add Security Keys. Insert and activate your first security key. If you have a compatible NFC key, bring it near the top of this iPhone." appear in the lower part of the screen. 
+
+In the background, the heading of the screen I had interacted with before the "Enter Your iPhone Passcode" prompt, which motivated me to stop recording the screen, reads as "Add the First Security Key"
+
+At the time, a brand new YubiKey was inserted into the iPhone's USB-C port.
+[00:00:41.790] COntrol Center media player
+
+Add the First Key Card
+
+Control Center swiped down moemntarily
+
+Can't add security key
+[00:01:03.443]  I swiped the Control Center is displaying. The screen brightness is approximately 90% up.
+[00:01:03.971]  The Control Center shows the Verizon network type as LTE. To its left, the signal strength icon shows two bars solid white and the other two gray. Inside the communication widget, the bright green colored cell icon shows two bars solid white and the other two light green.
+[00:01:04.543]  I increased the screen brightness all the way up to 100%. Was I unable to see the interface? I mean the screen brightness was at 90% already.
+[00:01:05.717]  I swiped the Control Center up out of view
+[00:01:52.866]  The prompt to Add Security Keys slid down out of view.
+[00:01:53.229]  The screen that had been in the background was in focus, with normal brightness. The heading "Add the First Security Key" is the only content on the screen.
+[00:01:53.361]  The Status Bar disappears completely (To fully appreciate the video's frame, look at SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_361 - add security keys out and Status Bar disappears completely.png").
+[00:01:53.382] The status bar fades out completelly
+[00:01:53.448] The status bar is fading back into view
+[00:01:53.691]  The Status Bar slowly faded back in to view, as the notification "Can't Add This Security Key. Try again with a different security key. Learn More. OK" faded in to view in the middle of the screen. 
+
+Apparently this is a "system notification"
+[00:01:53.745] Can't Add This Security Key dialog
+[00:02:40.097]  Although I presume I tapped the OK button, the screenrecording does not show any sign of what triggered the notification to fade out of view. In other words, as opposed to the previous instance in which I tried to add the security keys and got this notification (screenrecording "2025-04-27_04-25-12_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-25-12_1.MP4" at TIMESTAMP 00:02:30.850, which shows the tapping of "Learn More"), this time the screenrecording does not show neither the "Learn More" nor the "OK" buttons to change color before the notification fades out of view.
+[00:02:40.419] Almost blank interface
+[00:02:40.559]  The screen that had been in the background was in focus, with normal brightness. The heading "Add the First Security Key" is the only content on the screen (SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_559 - Add the First Security Key content by itself.png"), and a second later, when more content appears on the screen, the padlock and the heading changed position (slightly further down) and were slightly larger (SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_592 - Add the First Security Key and padlock moved and larger.png")
+[00:02:40.584] Additional content suddenly appears
+[00:02:40.592]  The screen "Add the First Security Key" screen showed more text under the heading; it read "Make sure you're using a supported security key. See the list of compatible keys. (blue colored letters imply this is a link) "
+
+Further down it shows: 
+
+Blue button with text "Try Again"
+The text "Set Up Later" r (blue colored letters imply this is a link)
+[00:02:42.253] Try Again was tapped
+[00:02:42.265]  I tapped the blue "Try Again" button
+[00:02:42.352] Gray button with spinning wheel
+[00:02:43.044]  After the button with the spinning wheel disappears, we again see this screen only with a padlock and the heading "Add the First Security Key". The image and the heading, as it occurred earlier at TIMESTAMP 00:02:40.559, but in reverse, the image and the text changed position (slightly further up) and size (SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-43_044 - Add the First Security Key and padlock back up smaller.png")
+[00:02:43.046] Almost blank interface
+[00:02:43.145] Card
+[00:02:43.242]  The prompt "Apple Account. Add Security Keys. Insert and activate your first security key. If you have a compatible NFC key, bring it near the top of this iPhone." slid up in to view.
+
+At the time, a brand new YubiKey was inserted in to the iPhone's USB-C port.
+[00:02:52.166] Signal strength decreased from two to one active bar
+[00:03:13.192] Signal strength increased from one to two active bars
+[00:04:35.560]  About 107 seconds later, the prompt "Add Security Keys" slid down out of view.
+[00:04:35.731] Almost blank interface
+[00:04:36.248]  Once again, as we saw at TIMESTAMP 00:02:40.592, the padlock and the heading "Add the First Security Key" changed position (slightly further down) and were slightly larger (SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-04-36_248 - Add the First Security Key and padlock down and larger.png")
+[00:04:36.259] Additional content suddenly appears
+[00:04:36.384] The status bar suddenly disappears
+[00:04:36.450] The status bar is fading back into view
+[00:04:39.242] Try Again was tapped
+[00:04:39.273]  I tapped the blue "Try Again" button
+[00:04:39.341] Gray button with spinning wheel
+[00:04:39.882] Network label changed to 5G
+[00:04:39.915] Garbled network label for a second
+[00:04:39.981] Network label changed to 5G
+[00:04:40.001]  The cell network changed from LTE to 5GUW
+[00:04:40.067] Button and additional content suddenly disappear, and smaller padlock and primary heading with the almost blank interface
+[00:04:40.165] Apple card starts
+[00:04:40.179] Network label changed to 5GUW
+[00:04:40.199]  The prompt "Apple Account. Add Security Keys. Insert and activate your first security key. If you have a compatible NFC key, bring it near the top of this iPhone." slid up in to view.
+
+At the time, a brand new YubiKey continues to be inserted in to the iPhone's USB-C port.
+[00:04:40.199] Apple card sliding up into view
+[00:05:50.128] Open website prompt
+[00:05:50.187]  The notification "Website NFC Tag Open "my.yubico.com" in Safari" slid down in to view.
+[00:05:56.926]  The Safari notification slid up out of view
+[00:06:24.840]  At this time, a brand new YubiKey continues to be inserted in to the iPhone's USB-C port.
+[00:06:25.201] Open website prompt
+[00:06:25.335]  Again, the notification "Website NFC Tag Open "my.yubico.com" in Safari" slid down in to view.
+[00:06:31.962]  Again, the Safari notification slid up out of view
+[00:06:38.198] Signal strength decreased from two to one active bar. Still 5GUW
+[00:06:38.495] Control Center swiped down into view
+[00:06:38.826] Screen brightness down to 95% from the 100% that was set at timestamp 00:01:04.543
+[00:06:38.949]  I swiped the Control Center in to view. 
+
+The interface shows the Verizon network type as 5GUW. To its left, the signal strength icon shows one bar solid white and the other three gray. Inside the communication widget, the bright green colored cell icon shows one bar solid white and the other three light green.
+
+NOTICE the screen brightness level control changed from the way I had set it, at TIMESTAMP 00:01:04.543, to about 95%.
+[00:06:39.991]  I swiped the Control Center out of view
+[00:06:40.039] Control Center fading out of view
+[00:06:40.123]  The signal strength increased from one to two bars. The network still 5GUW type.
+[00:06:40.171] Signal strength increased from one to two active bars
+[00:06:40.189]  The prompt "Add Security Keys" slid down out of view.
+[00:06:40.402] As the App switcher was triggered, the dialog "Cellular Data is Turned Off for 'Notes'" is fading into view
+[00:06:40.519]  As I switched apps, the notification "Cellular Data is Turned Off for "Notes" You can turn on cellular data for this app in Safari. Settings. OK" faded in to view in the middle of the screen.
+[00:06:40.732] As the common status bar suddenly disappeared, the Notes' app own status bar suddenly appeared
+[00:06:41.126]  The Notes app is visible in the background, while the apparent "system notification" is open in the middle of the screen.
+[00:06:41.161] The Notes app interface is displaying
+[00:07:31.762]  I pressed the volume and power buttons to do a hard reset of the iPhone.
+
+As I ended the screenrecording, the status bar, from left to right, showed the time 4:59, with the silence icon to the right. A red circle inside the dynamic island (which indicates the screen recorder is in use). Further to the right, the signal strength icon showed two black bars and the other two gray. Next to it, the network type as 5GUW. Farthest  to the right, the last icon, the battery charge level, partially filled with the number 37 inside of it.
+[00:07:31.795]  HIGHLIGHTS: 
+
+During this screenrecording I observed more than one anomaly. I list my observation below: 
+
+1) During this screenrecording, the Status bar behaved anomalously more than once. The screenshots listed below illustrate the incidents: 
+
+    a) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-00-01_110 - status bar time twice different sizes jumbled.png"
+
+    b) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_361 - add security keys out and Status Bar disappears completely.png"
+
+    c) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-06-40_532 - Switching apps missing their own status bar.png" (perhaps this is the correct behavior of the status bar, but then the screenrecordings I captured shows many instances in which more than one status bar is in view as I switched, maximized, or minimized apps)
+
+I think that the status bar disappearing completely before an apparent system notification that states the keys could not be added is a compelling sign that the phone was hacked and was being controlled remotely. 
+
+2) After the apparent "system notification" faded out of view, the screen with an image of a padlock and the heading "Add the First Security Key" appears by itself for a couple of seconds. Then, when apparently the same screen is filled with more content, the padlock and the heading changed position (slightly further down) and were slightly larger. Furthermore, after I tapped the "Try Again" button, the same thing happens but in reverse when the rest of the content disappears from the screen. The SCREENSHOTS listed below can help an analytic eye better appreciate this anomaly: 
+
+    a) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_559 - Add the First Security Key content by itself.png"
+
+    b) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_592 - Add the First Security Key and padlock moved and larger.png"
+
+    c) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-43_044 - Add the First Security Key and padlock back up smaller.png"
+
+    d) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-04-36_248 - Add the First Security Key and padlock down and larger.png"
+
+3) The screen brightness level control accessible through the Control Center changed on its own from what I had set it to. At TIMESTAMP # I set it to 100%, and as I am about to stop recording the screen, TIMESTAMP 00:
+06:38.949, the level appears changed to about 95%. View the screenshots listed below to compare both states (keep in mind I am recording the screen, and after I had set the level at 100%, I do not interact with it again. I became aware of the change while preparing for this filing):
+
+    a) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-04_616 - Control Center Screen Brigthness Set 100 Percent.png"
+
+    b) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-06-38_949 - Control Center Screen Brightness Level changed itself.png"
+[00:07:31.795] The end of this screen recording is missing the Control Center.
