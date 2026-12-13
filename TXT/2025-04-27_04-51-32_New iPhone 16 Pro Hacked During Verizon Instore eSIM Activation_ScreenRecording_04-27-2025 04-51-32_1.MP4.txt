@@ -128,8 +128,7 @@ The Right-Edge Interface Icons
 o	A heart symbol (Favorites/Home group, the current one).
 o	A musical note symbol (Media Playback group).
 o	A wireless transmission symbol (Connectivity group).
-[00:01:03.971] The Control Center shows the Verizon network type as LTE. To its left, the signal strength icon shows two bars solid white and the other two gray. Inside the communication widget, the bright green colored cell icon shows two bars solid white and the other two light green.
-[00:01:04.543] I increased the screen brightness all the way up to 100%. Was I unable to see the interface? I mean the screen brightness was at 90% already.
+[00:01:04.727] The level of the screen brightness was increased from 85% to 100%.
 [00:01:05.717] I swiped the Control Center up out of view
 [00:01:52.866] The prompt to Add Security Keys slid down out of view.
 [00:01:53.229] The screen that had been in the background was in focus, with normal brightness. The heading "Add the First Security Key" is the only content on the screen.
@@ -223,7 +222,13 @@ During this screenrecording I observed more than one anomaly. I list my observat
 
 I think that the status bar disappearing completely before an apparent system notification that states the keys could not be added is a compelling sign that the phone was hacked and was being controlled remotely. 
 
-2) After the apparent "system notification" faded out of view, the screen with an image of a padlock and the heading "Add the First Security Key" appears by itself for a couple of seconds. Then, when apparently the same screen is filled with more content, the padlock and the heading changed position (slightly further down) and were slightly larger. Furthermore, after I tapped the "Try Again" button, the same thing happens but in reverse when the rest of the content disappears from the screen. The SCREENSHOTS listed below can help an analytic eye better appreciate this anomaly: 
+2) The fact that the user increased the level of the screen brightness from 85% to 100% at the video's timestamp 00:01:04.727 is telling that the user was presented with a darker screen than what a properly functioning system truly renders at 85%. For example, in the first captured screen recording, the screen brightness level is all the way down, and from the diverse interaction with the device's interfaces, we can inferred the user had no problem viewing the screen at that level. 
+
+Then, on screen recording with filename "2025-04-27_04-23-04_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-23-04_1.MP4", we see the opening scene with the Control Center showing the level of the screen brightness at 20%. At the end of the screen recording, the Control Center again shows the same 20% screen brightness level. 
+
+So, why in this later captured screen recording does the user needs to increase the screen brightness to such a level? I am the user, and I recall that under the same conditions, I was parked in my van, and laying down in the cargo area, same conditions as the previous screen recordings, but the screen inexplicably was very dark. I could not distinguish very well.
+
+3) After the apparent "system notification" faded out of view, the screen with an image of a padlock and the heading "Add the First Security Key" appears by itself for a couple of seconds. Then, when apparently the same screen is filled with more content, the padlock and the heading changed position (slightly further down) and were slightly larger. Furthermore, after I tapped the "Try Again" button, the same thing happens but in reverse when the rest of the content disappears from the screen. The SCREENSHOTS listed below can help an analytic eye better appreciate this anomaly: 
 
     a) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_559 - Add the First Security Key content by itself.png"
 
