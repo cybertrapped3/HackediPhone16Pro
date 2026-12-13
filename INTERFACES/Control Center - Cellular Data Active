@@ -11,13 +11,13 @@ o	A battery indicator positioned on the right displaying a battery level of 48%.
 The Connectivity Module
 The upper-left Control Center module contains a group of connectivity-related controls arranged within a rounded rectangular panel. 
 •	The following controls are displayed:
-o	Airplane Mode, displayed as an orange circular button with a white airplane symbol, visually indicating an active or enabled state.
+o	Airplane Mode, displayed as an orange circular button with a white airplane symbol, visually indicating an inactive state.
 o	AirDrop, displayed as a gray circular button with a white AirDrop symbol, indicating an inactive state.
 o	Wi-Fi, displayed as a gray circular button containing a Wi-Fi symbol with a diagonal slash through the symbol, indicating an inactive state.
 o	Four additional controls displaying symbols visually consistent with:
-	Cellular data displayed as a gray circular button with its symbol as a muted gray shape, indicating a disabled and non-operable state.
+	Cellular data displayed as a bright green circular button with the signal strength icon showing two white active bars and two gray inactive bars.
 	Bluetooth displayed as a gray circular button with its symbol as a white shape, indicating an inactive state.
-	Hot spot displayed as a gray circular button with its symbol as a muted gray shape, indicating a disabled and non-operable state.
+	Hot spot displayed as a gray circular button with its symbol as a white shape, indicating an inactive state.
 	VPN displayed as a gray circular button with its symbol as a muted gray shape, indicating a disabled and non-operable state.
 The Media Playback Module
 The upper-right Control Center module contains the media playback controls. 
