@@ -118,7 +118,7 @@ View Exhibits 2025-04-27_04-25-12 – G through K for detailed screenshots of th
 [00:02:30.784] The option "Learn More" was tapped.
 [00:02:30.950] The system-dialog faded out of view
 [00:02:31.213] The "Add the First Security Key" interface has a large blank space. View exhibit 2025-04-27_04-25-12 – M for a still image of this frame. 
-[00:02:31.374] Suddenly, the heading “Add the First Security Key” was replaced by content organized into two distinct sections: 
+[00:02:31.374] Suddenly, additional content appeared under the “Add the First Security Key” heading; the content is organized into two distinct sections:
 •	Introductory information: 
 o	Immediately below the primary heading, the interface displays the following explanatory text:
 o	Explanatory text: “Make sure you're using a supported security key.”
