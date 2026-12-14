@@ -135,18 +135,33 @@ o	A wireless transmission symbol (Connectivity group).
 The interface appears without change as compared to the description rendered at timestamp 00:00:01.572.
 [00:01:52.832] The Apple Account Bottom Sheet is sliding down out of view.
 [00:01:52.866] The prompt to Add Security Keys slid down out of view, and the scrim overlay is fading out.
-[00:01:53.229] The screen that had been in the background was in focus, with normal brightness. The heading "Add the First Security Key" is the only content on the screen.
-[00:01:53.361] The Status Bar disappears completely (To fully appreciate the video's frame, look at SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_361 - add security keys out and Status Bar disappears completely.png").
-[00:01:53.382] The status bar fades out completelly
+[00:01:53.063] The "Add the First Security Key" interface has a large blank space.
+[00:01:53.360] The Status Bar disappears completely. To fully appreciate the video's frame, look at SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_360 - Add the First Security Key - Status Bar Icons Disappear.png"
 [00:01:53.448] The status bar is fading back into view
-[00:01:53.691] The Status Bar slowly faded back in to view, as the notification "Can't Add This Security Key. Try again with a different security key. Learn More. OK" faded in to view in the middle of the screen. 
+[00:01:53.690] The Status Bar slowly faded back in to view.
 
-Apparently this is a "system notification"
-[00:01:53.745] Can't Add This Security Key dialog
-[00:02:40.097] Although I presume I tapped the OK button, the screenrecording does not show any sign of what triggered the notification to fade out of view. In other words, as opposed to the previous instance in which I tried to add the security keys and got this notification (screenrecording "2025-04-27_04-25-12_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-25-12_1.MP4" at TIMESTAMP 00:02:30.850, which shows the tapping of "Learn More"), this time the screenrecording does not show neither the "Learn More" nor the "OK" buttons to change color before the notification fades out of view.
-[00:02:40.419] Almost blank interface
-[00:02:40.559] The screen that had been in the background was in focus, with normal brightness. The heading "Add the First Security Key" is the only content on the screen (SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_559 - Add the First Security Key content by itself.png"), and a second later, when more content appears on the screen, the padlock and the heading changed position (slightly further down) and were slightly larger (SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_592 - Add the First Security Key and padlock moved and larger.png")
-[00:02:40.584] Additional content suddenly appears
+SCREENSHOTS: 
+Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_426 - Add the First Security Key - Status Bar Fading Into View FRAME 6802.png
+Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_459 - Add the First Security Key - Status Bar Fading Into View FRAME 6804.png
+Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_492 - Add the First Security Key - Status Bar Fading Into View FRAME 6806.png
+Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_525 - Add the First Security Key - Status Bar Fading Into View FRAME 6808.png
+Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_558 - Add the First Security Key - Status Bar Fading Into View FRAME 6810.png
+Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_591 - Add the First Security Key - Status Bar Fading Into View FRAME 6812.png
+Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_624 - Add the First Security Key - Status Bar Fading Into View FRAME 6814.png
+Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_657 - Add the First Security Key - Status Bar Fading Into View FRAME 6816.png
+Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_690 - Add the First Security Key - Status Bar Faded Into View FRAME 6818.png
+[00:01:53.756] The system dialog "Can't Add This Security Key. Try again with a different security key. Learn More. OK" is fading into view.
+[00:02:40.097] Although it is presumed that the “OK” button was tapped, the screen recording provides no visual indication of what triggered the notification to disappear.
+
+In other words, unlike the previous instance in which an attempt was made to add the security keys and the same notification appeared (see screen recording “2025-04-27_04-25-12_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-25-12_1.MP4” at timestamp 00:02:30.850), which shows the “Learn More” button being tapped, the current screen recording does not show either the “Learn More” or “OK” button changing color to indicate that it was tapped before the notification disappears from view.
+[00:02:40.381] The "Add the First Security Key" interface has a large blank space. 
+[00:02:40.558] 
+[00:02:40.559] The screen that had been in the background was in focus, with normal brightness. The heading "Add the First Security Key" is the only content on the screen, and in the next frame, when more content appears on the screen, the padlock and the heading changed position (slightly further down) and were slightly larger. SCREENSHOTS: 
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller.png
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_591 - Add the First Security Key - Padlock and Heading Larger.png
+
+[00:02:40.584] Additional content suddenly appears.
+[00:02:40.591] 
 [00:02:40.592] The screen "Add the First Security Key" screen showed more text under the heading; it read "Make sure you're using a supported security key. See the list of compatible keys. (blue colored letters imply this is a link) "
 
 Further down it shows: 
@@ -234,7 +249,9 @@ It is important to point out that in a previous screen recording where the same 
 
 So, why in this video the user also needs to increase the screen brightness to such a level? I am the user, and I recall that under the same conditions, I was parked in my van, and laying down in the cargo area, same conditions as the previous screen recordings, but the screen inexplicably was very dark. I could not distinguish very well.
 
-3) After the apparent "system notification" faded out of view, the screen with an image of a padlock and the heading "Add the First Security Key" appears by itself for a couple of seconds. Then, when apparently the same screen is filled with more content, the padlock and the heading changed position (slightly further down) and were slightly larger. Furthermore, after I tapped the "Try Again" button, the same thing happens but in reverse when the rest of the content disappears from the screen. The SCREENSHOTS listed below can help an analytic eye better appreciate this anomaly: 
+3) At timestamp 00:01:53.360, the status bar suddenly disappears. To fully appreciate the video's frame, look at SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_360 - Add the First Security Key - Status Bar Icons Disappear.png"
+
+4) After the apparent "system notification" faded out of view, the screen with an image of a padlock and the heading "Add the First Security Key" appears by itself for a couple of seconds. Then, when apparently the same screen is filled with more content, the padlock and the heading changed position (slightly further down) and were slightly larger. Furthermore, after I tapped the "Try Again" button, the same thing happens but in reverse when the rest of the content disappears from the screen. The SCREENSHOTS listed below can help an analytic eye better appreciate this anomaly: 
 
     a) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_559 - Add the First Security Key content by itself.png"
 
