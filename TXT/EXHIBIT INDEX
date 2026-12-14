@@ -1270,7 +1270,7 @@ View Exhibits 2025-04-27_04-25-12 – G through K for detailed screenshots of th
 [00:02:30.784] The option "Learn More" was tapped.
 [00:02:30.950] The system-dialog faded out of view
 [00:02:31.213] The "Add the First Security Key" interface has a large blank space. View exhibit 2025-04-27_04-25-12 – M for a still image of this frame. 
-[00:02:31.374] Suddenly, the heading “Add the First Security Key” was replaced by content organized into two distinct sections: 
+[00:02:31.374] Suddenly, additional content appeared under the “Add the First Security Key” heading; the content is organized into two distinct sections: 
 •	Introductory information: 
 o	Immediately below the primary heading, the interface displays the following explanatory text:
 o	Explanatory text: “Make sure you're using a supported security key.”
@@ -1535,7 +1535,9 @@ o	Two circular arrow icons appear near the center of the screen, providing undo 
 •	Share Control: 
 o	The share icon in the upper-right navigation area changes from muted gray to yellow, indicating that the sharing functionality is now available.
 These visual changes reflect the transition from an empty, newly opened note to an actively edited note containing user-entered content.
-[00:03:07.808] An additional sentence is typed: The first yubikey I set up was disabled, and as I try to screenrecord what happens when I insert the key, there are notices that appear in the screen, the video is clipped or tampered with.
+[00:02:25.965] The following note has been typed: This IPhone 16 pro was purchased yesterday and it was hacked during the Verizon cell activation. The first yubikey I set up was disabled, and as I try to screenrecord what happens when I insert the
+[00:02:58.101] The typing of the note continues: key, there are notices that appear in the screen, the video is clipped or tampered with
+[00:03:07.856] A period is added to the end of the sentence.
 [00:04:10.143] An additional sentence is typed: When I enter the phone pin, which supposedly is not recorded by screen recording, I will stop recording,
 [00:05:07.691] An additional sentence is typed: and then begin recording when the key is actually inserted but "not recognized by system"
 [00:05:44.419] Additional text is typed: and apparently sent to web
