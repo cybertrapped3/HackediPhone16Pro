@@ -154,19 +154,34 @@ Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM
 [00:02:40.097] Although it is presumed that the “OK” button was tapped, the screen recording provides no visual indication of what triggered the notification to disappear.
 
 In other words, unlike the previous instance in which an attempt was made to add the security keys and the same notification appeared (see screen recording “2025-04-27_04-25-12_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-25-12_1.MP4” at timestamp 00:02:30.850), which shows the “Learn More” button being tapped, the current screen recording does not show either the “Learn More” or “OK” button changing color to indicate that it was tapped before the notification disappears from view.
-[00:02:40.381] The "Add the First Security Key" interface has a large blank space. 
-[00:02:40.584] Additional content suddenly appears.
+[00:02:40.381] The "Add the First Security Key" interface has a large blank space.
+[00:02:40.584] Sudden Change in the Layout, Positioning, and Size of the “Add the First Security Key” Interface
 
-Notice that when the  "Add the First Security Key" interface was almost blank, the padlock and heading were slightly higher up and slightly smaller. When additional content suddenly appeared, the padlock and heading were slightly lower and significantly larger. Is almost like the interfaces was replaced.
+Additional interface content appears, accompanied by noticeable changes in the positioning and dimensions of the existing padlock icon and heading.
+
+The padlock icon becomes noticeably larger, increasing from slightly more than 4 to slightly more than 6 grid squares in width, and from slightly more than 7 to slightly more than 9 grid squares in height.
+The padlock shifts approximately 2 grid squares downward and 1 grid square to the left.
+The heading shifts approximately 6 grid squares downward, while its horizontal position remains unchanged.
+The heading's measured dimensions remain approximately the same, despite its substantial downward displacement.
+Additional interface content appears at the same time as these changes.
+
+•	The additional content is organized into two distinct sections: 
+o	Introductory information: 
+	Immediately below the primary heading, the interface displays the following explanatory text:
+•	Explanatory text: “Make sure you're using a supported security key.”
+•	Additional information link: “See the list of compatible keys.” This text appears in blue, indicating an interactive link.
+o	Actionable buttons: At the bottom of the interface, two action buttons are displayed:
+	Primary button – “Try Again”: A prominent blue button with white lettering, spanning almost the entire width of the interface.
+	Secondary button – “Set Up Later”: A borderless button with blue lettering, positioned beneath the primary button. It is only partially visible in the screenshot.
 
 SCREENSHOTS: 
-- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller.png
-- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_591 - Add the First Security Key - Padlock and Heading Larger.png
-[00:02:40.616] The "Add the First Security Key" interface is displaying.
-CONTINUE HERE
-[00:02:42.253] Try Again was tapped
-[00:02:42.265] I tapped the blue "Try Again" button
+
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller Grid.png
+
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_591 - Add the First Security Key - Padlock and Heading Larger Grid.png
+[00:02:42.252] Try Again was tapped.
 [00:02:42.352] Gray button with spinning wheel
+CONTINUE HERE
 [00:02:43.044] After the button with the spinning wheel disappears, we again see this screen only with a padlock and the heading "Add the First Security Key". The image and the heading, as it occurred earlier at TIMESTAMP 00:02:40.559, but in reverse, the image and the text changed position (slightly further up) and size (SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-43_044 - Add the First Security Key and padlock back up smaller.png")
 [00:02:43.046] Almost blank interface
 [00:02:43.145] Card
@@ -262,7 +277,55 @@ Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM
 
 In other words, unlike the previous instance in which an attempt was made to add the security keys and the same notification appeared (see screen recording “2025-04-27_04-25-12_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-25-12_1.MP4” at timestamp 00:02:30.850), which shows the “Learn More” button being tapped, the current screen recording does not show either the “Learn More” or “OK” button changing color to indicate that it was tapped before the notification disappears from view.
 
-5) After the apparent "system notification" faded out of view, the screen with an image of a padlock and the heading "Add the First Security Key" appears by itself for a couple of seconds. Then, when apparently the same screen is filled with more content, the padlock and the heading changed position (slightly further down) and were slightly larger. Furthermore, after I tapped the "Try Again" button, the same thing happens but in reverse when the rest of the content disappears from the screen. The SCREENSHOTS listed below can help an analytic eye better appreciate this anomaly: 
+5) [00:02:40.584] – Sudden Change in the Layout, Positioning, and Size of the “Add the First Security Key” Interface
+
+At approximately 00:02:40.584, the previously displayed, nearly blank “Add the First Security Key” interface undergoes a sudden and visually significant change. Additional interface content appears, accompanied by noticeable changes in the positioning and dimensions of the existing padlock icon and heading.
+
+A comparison of the two consecutive screenshots reveals that this is not simply a matter of additional content appearing within an otherwise unchanged interface. The padlock icon and heading also change in size and vertical position, giving the appearance that the original interface has been replaced or re-rendered with a differently scaled and positioned version.
+
+Measurements taken using the superimposed grid in the screenshots reveal the following differences:
+
+1. Previously displayed, nearly blank interface (00:02:40.558)
+
+Padlock position: Approximately 21 grid squares from the top edge and 28 grid squares from the left edge.
+Padlock dimensions: Slightly more than 4 grid squares wide and slightly more than 7 grid squares tall.
+Heading position: Approximately 32 grid squares from the top edge and 15 grid squares from the left edge.
+Heading dimensions: Approximately 30 grid squares wide and 10 grid squares tall.
+
+2. Interface after additional content appears (00:02:40.591)
+
+Padlock position: Approximately 23 grid squares from the top edge and 27 grid squares from the left edge.
+Padlock dimensions: Slightly more than 6 grid squares wide and slightly more than 9 grid squares tall.
+Heading position: Approximately 38 grid squares from the top edge and 15 grid squares from the left edge.
+Heading dimensions: Approximately 30 grid squares wide and 10 grid squares tall.
+
+3. Significance of the observed changes
+
+The comparison demonstrates several simultaneous changes:
+
+The padlock icon becomes noticeably larger, increasing from slightly more than 4 to slightly more than 6 grid squares in width, and from slightly more than 7 to slightly more than 9 grid squares in height.
+The padlock shifts approximately 2 grid squares downward and 1 grid square to the left.
+The heading shifts approximately 6 grid squares downward, while its horizontal position remains unchanged.
+The heading's measured dimensions remain approximately the same, despite its substantial downward displacement.
+Additional interface content appears at the same time as these changes.
+
+Taken together, these simultaneous visual changes indicate that the interface underwent more than a simple content addition. The existing visual elements were also repositioned and, in the case of the padlock, substantially enlarged. The resulting screen appears to have a different layout and visual scale from the nearly blank interface displayed immediately beforehand.
+
+SCREENSHOTS listed below can help an analytic eye better appreciate this anomaly: 
+
+LATEST SCREENSHOTS UPLAODED TO GITHUB: 
+
+SCREENSHOTS: 
+
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller.png
+
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller Grid.png
+
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_591 - Add the First Security Key - Padlock and Heading Larger.png
+
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_591 - Add the First Security Key - Padlock and Heading Larger Grid.png
+
+ORIGINAL AND MISSING SCREENSHOTS
 
     a) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_559 - Add the First Security Key content by itself.png"
 
