@@ -180,23 +180,50 @@ SCREENSHOTS:
 
 - Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_591 - Add the First Security Key - Padlock and Heading Larger Grid.png
 [00:02:42.252] Try Again was tapped.
-[00:02:42.352] Gray button with spinning wheel
-CONTINUE HERE
-[00:02:43.044] After the button with the spinning wheel disappears, we again see this screen only with a padlock and the heading "Add the First Security Key". The image and the heading, as it occurred earlier at TIMESTAMP 00:02:40.559, but in reverse, the image and the text changed position (slightly further up) and size (SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-43_044 - Add the First Security Key and padlock back up smaller.png")
-[00:02:43.046] Almost blank interface
-[00:02:43.145] Card
-[00:02:43.242] The prompt "Apple Account. Add Security Keys. Insert and activate your first security key. If you have a compatible NFC key, bring it near the top of this iPhone." slid up in to view.
+[00:02:42.352] The background of the "Try Again" button changed color from blue to gray, and the text was replaced by a spinning wheel. 
+[00:02:43.044] The additional content that had appeared at timestamp 00:02:40.584 disappeared (explanatory text, link and buttons), and the padlock icon and heading where resized and repositioned as these appeared before the additional content appeared (when the interface was almost blank).
 
-At the time, a brand new YubiKey was inserted in to the iPhone's USB-C port.
-[00:02:52.166] Signal strength decreased from two to one active bar
+SCREENSHOTS: 
+
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller.png
+[00:02:43.143] The Apple Account bottom sheet is sliding up into view. As the bottom sheet moves up, an overlay is dimming the "Add the First Security Key" interface. 
+[00:02:43.572] The “Add the First Security Key” is now displayed with a semi-transparent black scrim overlay, and the Apple Account bottom sheet is presented in the foreground:
+
+•	The Apple Account Bottom Sheet in the foreground is organized into two primary sections:
+o	Upper Section (Header)
+	Heading: “Apple Account,” displayed at the top of the bottom sheet.
+	Close Control: A circular close icon positioned adjacent to the heading, providing a means to dismiss the bottom sheet.
+o	Main Content Section
+	Illustrations: Two blue security-key illustrations are positioned near the upper portion of the content area:
+•	First illustration: A physical security key featuring a USB-C connector at its lower end and a flashlight-like component at its upper end.
+•	Second illustration: A physical security key featuring a touch sensor and a USB-C connector at its lower end.
+	Primary Heading: “Add Security Keys,” displayed in large, bold, black lettering and horizontally centered.
+	Explanatory Text: The following instructional text appears beneath the heading:
+•	“Insert and activate your first security key. If you have a compatible NFC key, bring it near the top of this iPhone.”
+
+Note that a physical NFC-enabled USB-C security key is already inserted into the iPhone's USB-C port, located along the bottom edge of the device.
+
+[00:02:52.166] Signal strength decreased from two to one active bar.
 [00:03:13.192] Signal strength increased from one to two active bars
-[00:04:35.560] About 107 seconds later, the prompt "Add Security Keys" slid down out of view.
-[00:04:35.731] Almost blank interface
-[00:04:36.248] Once again, as we saw at TIMESTAMP 00:02:40.592, the padlock and the heading "Add the First Security Key" changed position (slightly further down) and were slightly larger (SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-04-36_248 - Add the First Security Key and padlock down and larger.png")
-[00:04:36.259] Additional content suddenly appears
-[00:04:36.384] The status bar suddenly disappears
-[00:04:36.450] The status bar is fading back into view
-[00:04:39.242] Try Again was tapped
+[00:04:35.560] About 107 seconds later, the prompt "Add Security Keys" is sliding down out of view.
+[00:04:35.731] The dark overlay has faded out of view, and the "Add the First Security Key" is back to the almost blank state.
+
+SCREENSHOTS: 
+
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller.png
+[00:04:36.248] Again, a sudden change in the layout, positioning, and size of the “Add the First Security Key” Interface, along with the additional content as described at timestamp 00:02:40.584.
+
+SCREENSHOTS: 
+
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_591 - Add the First Security Key - Padlock and Heading Larger.png
+[00:04:36.379] The status bar suddenly disappeared.
+
+SCREENSHOT: 
+
+"Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_360 - Add the First Security Key - Status Bar Icons Disappear.png"
+[00:04:36.450] As it happened before at timestamp 00:01:53.690, the status bar is fading back into view.
+[00:04:39.242] Try Again was tapped.
+CONTINUE HERE
 [00:04:39.273] I tapped the blue "Try Again" button
 [00:04:39.341] Gray button with spinning wheel
 [00:04:39.882] Network label changed to 5G
