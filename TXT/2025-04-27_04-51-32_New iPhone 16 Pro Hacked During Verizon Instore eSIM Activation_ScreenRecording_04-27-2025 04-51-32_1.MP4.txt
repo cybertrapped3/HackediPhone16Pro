@@ -254,6 +254,11 @@ o	Right side icon: immediately below the time, a small square with rounded corne
 [00:06:38.198] Signal strength decreased from two to one active bar. Still 5GUW
 [00:06:38.495] The Control Center was swiped down into view.
 [00:06:38.826] Screen brightness down to 95% from the 100% that was set at timestamp 00:01:04.727.
+[00:06:38.858] The Control Center shows some changes as compared to the description rendered at timestamp 00:01:03.869:
+1) The signal strength decreased from two to one active bar, and the network label changed from LTE to 5GUW.
+2) The battery charge level decreased from 39% to 37%.
+CONTINUE HERE
+
 [00:06:38.949] I swiped the Control Center in to view. 
 
 The interface shows the Verizon network type as 5GUW. To its left, the signal strength icon shows one bar solid white and the other three gray. Inside the communication widget, the bright green colored cell icon shows one bar solid white and the other three light green.
