@@ -262,7 +262,8 @@ o	Right side icon: immediately below the time, a small square with rounded corne
 [00:06:40.724] The Notes app becomes visible in the background as the system alert remains superimposed over the app. The alert reads: "Cellular Data is Turned Off for 'Notes.' You can turn on cellular data for this app in Settings." The available options are "Settings" and "OK."
 [00:06:41.126] The Notes app remains visible in the background, with the system alert displayed in the center of the screen.
 [00:06:41.186] The Notes app finishes transitioning into view, while the system alert remains displayed.
-[00:07:31.729] The screen registered a hardware input when the side/power button was pressed on the right side of the device, prompting the power HUD—rendered as a black, vertically oriented, thin elongated capsule—to appear dynamically along the right margin of the display. 
+[00:07:31.729] The screen registered a hardware input when the side/power button was pressed on the right side of the device, prompting the power HUD—rendered as a black, vertically oriented, thin elongated capsule—to appear dynamically along the right margin of the display.
+[00:07:31.795] The power-off and emergency call interface are missing from the end of this screen recording. In a screen recording captured days later (filename: "2025-04-29_09-25-18_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-29-2025 09-25-18_1.MP4"), the interface properly displayed as the same process was followed (described at timestamp 00:07:31.729).
 [00:07:31.795] HIGHLIGHTS: 
 
 During this screenrecording I observed more than one anomaly. I list my observation below: 
@@ -366,4 +367,3 @@ ORIGINAL AND MISSING SCREENSHOTS
     a) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-04_616 - Control Center Screen Brigthness Set 100 Percent.png"
 
     b) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-06-38_949 - Control Center Screen Brightness Level changed itself.png"
-[00:07:31.795] The power-off and emergency call interface call are missing from the end of this screen recording. In a screen recording captured days later, the interface properly displayed as the same process was followed (described at timestamp 00:07:31.729).
