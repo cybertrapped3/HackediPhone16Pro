@@ -249,30 +249,20 @@ o	Right side icon: immediately below the time, a small square with rounded corne
 [00:06:25.199] Again, the notification "Website NFC Tag Open "my.yubico.com" in Safari" is sliding down in to view.
 [00:06:31.991] Again, the notification is sliding up out of view.
 [00:06:38.168] At the top of the screen, in the status bar, the signal strength decreased from two to one active bar. The network label continues as 5GUW.
-[00:06:38.198] Signal strength decreased from two to one active bar. Still 5GUW
 [00:06:38.495] The Control Center was swiped down into view.
 [00:06:38.826] Screen brightness down to 95% from the 100% that was set at timestamp 00:01:04.727.
-[00:06:38.858] The Control Center shows some changes as compared to the description rendered at timestamp 00:01:03.869:
+[00:06:38.858] As compared to the description rendered at timestamp 00:01:03.869, the Control Center shows the following changes :
 1) The signal strength decreased from two to one active bar, and the network label changed from LTE to 5GUW.
 2) The battery charge level decreased from 39% to 37%.
 3) Inside the Connectivity group, the bright-green cell icon, shows the signal strength decreased from two to one active bars.
-[00:06:38.949] I swiped the Control Center in to view. 
-
-The interface shows the Verizon network type as 5GUW. To its left, the signal strength icon shows one bar solid white and the other three gray. Inside the communication widget, the bright green colored cell icon shows one bar solid white and the other three light green.
-
-NOTICE the screen brightness level control changed from the way I had set it, at TIMESTAMP 00:01:04.543, to about 95%.
 [00:06:39.965] The Control Center was swiped up out of view.
-[00:06:40.163] As the Control Center fades out of view, the "Apple Account" bottom sheet is sliding down out of view, and the signal strength is increasing from one to two bars. The network still 5GUW type.
+[00:06:40.163] As the Control Center fades out of view, the "Apple Account" bottom sheet is sliding down out of view. Simultaneously, the cellular signal indicator increases from one to two bars, while the network indicator continues to display "5G UW."
 [00:06:40.394] The "Add the First Security Key" interface is almost blank.
-[00:06:40.402] As the App switcher was triggered, the dialog "Cellular Data is Turned Off for 'Notes'" is fading into view over the "Add the First Security Key" interface.
-[00:06:40.519] As I switched apps, the notification "Cellular Data is Turned Off for "Notes" You can turn on cellular data for this app in Safari. Settings. OK" faded in to view in the middle of the screen.
-[00:06:40.724] As the Notes app is setting into focus, the system dialog "Cellular Data is Turned Off for "Notes" You can turn on cellular data for this app in Safari. Settings. OK" is superimposed on the App.
-[00:06:40.732] As the common status bar suddenly disappeared, the Notes' app own status bar suddenly appeared
-[00:06:41.126] The Notes app is visible in the background, while the apparent "system notification" is open in the middle of the screen.
-[00:06:41.186] The Notes app has settled into focus. 
-[00:07:31.762] I pressed the volume and power buttons to do a hard reset of the iPhone.
-
-As I ended the screenrecording, the status bar, from left to right, showed the time 4:59, with the silence icon to the right. A red circle inside the dynamic island (which indicates the screen recorder is in use). Further to the right, the signal strength icon showed two black bars and the other two gray. Next to it, the network type as 5GUW. Farthest  to the right, the last icon, the battery charge level, partially filled with the number 37 inside of it.
+[00:06:40.419] As the App Switcher is invoked, the system alert "Cellular Data is Turned Off for 'Notes'" begins to appear over the "Add the First Security Key" interface.
+[00:06:40.724] The Notes app becomes visible in the background as the system alert remains superimposed over the app. The alert reads: "Cellular Data is Turned Off for 'Notes.' You can turn on cellular data for this app in Settings." The available options are "Settings" and "OK."
+[00:06:41.126] The Notes app remains visible in the background, with the system alert displayed in the center of the screen.
+[00:06:41.186] The Notes app finishes transitioning into view, while the system alert remains displayed.
+[00:07:31.729] The screen registered a hardware input when the side/power button was pressed on the right side of the device, prompting the power HUD—rendered as a black, vertically oriented, thin elongated capsule—to appear dynamically along the right margin of the display. 
 [00:07:31.795] HIGHLIGHTS: 
 
 During this screenrecording I observed more than one anomaly. I list my observation below: 
@@ -376,3 +366,4 @@ ORIGINAL AND MISSING SCREENSHOTS
     a) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-04_616 - Control Center Screen Brigthness Set 100 Percent.png"
 
     b) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-06-38_949 - Control Center Screen Brightness Level changed itself.png"
+[00:07:31.795] The power-off and emergency call interface call are missing from the end of this screen recording. In a screen recording captured days later, the interface properly displayed as the same process was followed (described at timestamp 00:07:31.729).
