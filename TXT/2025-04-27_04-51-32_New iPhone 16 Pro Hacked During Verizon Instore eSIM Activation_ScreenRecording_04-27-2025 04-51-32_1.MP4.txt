@@ -180,46 +180,85 @@ SCREENSHOTS:
 
 - Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_591 - Add the First Security Key - Padlock and Heading Larger Grid.png
 [00:02:42.252] Try Again was tapped.
-[00:02:42.352] Gray button with spinning wheel
-CONTINUE HERE
-[00:02:43.044] After the button with the spinning wheel disappears, we again see this screen only with a padlock and the heading "Add the First Security Key". The image and the heading, as it occurred earlier at TIMESTAMP 00:02:40.559, but in reverse, the image and the text changed position (slightly further up) and size (SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-43_044 - Add the First Security Key and padlock back up smaller.png")
-[00:02:43.046] Almost blank interface
-[00:02:43.145] Card
-[00:02:43.242] The prompt "Apple Account. Add Security Keys. Insert and activate your first security key. If you have a compatible NFC key, bring it near the top of this iPhone." slid up in to view.
+[00:02:42.352] The background of the "Try Again" button changed color from blue to gray, and the text was replaced by a spinning wheel. 
+[00:02:43.044] The additional content that had appeared at timestamp 00:02:40.584 disappeared (explanatory text, link and buttons), and the padlock icon and heading where resized and repositioned as these appeared before the additional content appeared (when the interface was almost blank).
 
-At the time, a brand new YubiKey was inserted in to the iPhone's USB-C port.
-[00:02:52.166] Signal strength decreased from two to one active bar
+SCREENSHOTS: 
+
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller.png
+[00:02:43.143] The Apple Account bottom sheet is sliding up into view. As the bottom sheet moves up, an overlay is dimming the "Add the First Security Key" interface. 
+[00:02:43.572] The “Add the First Security Key” is now displayed with a semi-transparent black scrim overlay, and the Apple Account bottom sheet is presented in the foreground:
+
+•	The Apple Account Bottom Sheet in the foreground is organized into two primary sections:
+o	Upper Section (Header)
+	Heading: “Apple Account,” displayed at the top of the bottom sheet.
+	Close Control: A circular close icon positioned adjacent to the heading, providing a means to dismiss the bottom sheet.
+o	Main Content Section
+	Illustrations: Two blue security-key illustrations are positioned near the upper portion of the content area:
+•	First illustration: A physical security key featuring a USB-C connector at its lower end and a flashlight-like component at its upper end.
+•	Second illustration: A physical security key featuring a touch sensor and a USB-C connector at its lower end.
+	Primary Heading: “Add Security Keys,” displayed in large, bold, black lettering and horizontally centered.
+	Explanatory Text: The following instructional text appears beneath the heading:
+•	“Insert and activate your first security key. If you have a compatible NFC key, bring it near the top of this iPhone.”
+
+Note that a physical NFC-enabled USB-C security key is already inserted into the iPhone's USB-C port, located along the bottom edge of the device.
+
+[00:02:52.166] Signal strength decreased from two to one active bar.
 [00:03:13.192] Signal strength increased from one to two active bars
-[00:04:35.560] About 107 seconds later, the prompt "Add Security Keys" slid down out of view.
-[00:04:35.731] Almost blank interface
-[00:04:36.248] Once again, as we saw at TIMESTAMP 00:02:40.592, the padlock and the heading "Add the First Security Key" changed position (slightly further down) and were slightly larger (SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-04-36_248 - Add the First Security Key and padlock down and larger.png")
-[00:04:36.259] Additional content suddenly appears
-[00:04:36.384] The status bar suddenly disappears
-[00:04:36.450] The status bar is fading back into view
-[00:04:39.242] Try Again was tapped
-[00:04:39.273] I tapped the blue "Try Again" button
-[00:04:39.341] Gray button with spinning wheel
-[00:04:39.882] Network label changed to 5G
-[00:04:39.915] Garbled network label for a second
-[00:04:39.981] Network label changed to 5G
-[00:04:40.001] The cell network changed from LTE to 5GUW
-[00:04:40.067] Button and additional content suddenly disappear, and smaller padlock and primary heading with the almost blank interface
-[00:04:40.165] Apple card starts
-[00:04:40.179] Network label changed to 5GUW
+[00:04:35.560] About 107 seconds later, the prompt "Add Security Keys" is sliding down out of view.
+[00:04:35.731] The dark overlay has faded out of view, and the "Add the First Security Key" is back to the almost blank state.
+
+SCREENSHOTS: 
+
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller.png
+[00:04:36.248] Again, a sudden change in the layout, positioning, and size of the “Add the First Security Key” Interface, along with the additional content as described at timestamp 00:02:40.584.
+
+SCREENSHOTS: 
+
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_591 - Add the First Security Key - Padlock and Heading Larger.png
+[00:04:36.379] The status bar suddenly disappeared.
+
+SCREENSHOT: 
+
+"Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_360 - Add the First Security Key - Status Bar Icons Disappear.png"
+[00:04:36.450] As it happened before at timestamp 00:01:53.690, the status bar is fading back into view.
+[00:04:39.242] Try Again was tapped.
+[00:04:39.341] The background of the "Try Again" button changed color from blue to gray, and the text was replaced by a spinning wheel. 
+[00:04:39.882] In the status bar, and the top of the page, the network label changed from LTE to 5G.
+[00:04:40.067] Again, the additional content that had appeared at timestamp 00:02:40.584 disappeared (explanatory text, link and buttons), and the padlock icon and heading where resized and repositioned as these appeared before the additional content appeared (when the interface was almost blank).
+
+SCREENSHOTS: 
+
+- Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller.png
+[00:04:40.165] The Apple Account bottom sheet is sliding up into view. As the bottom sheet moves up, an overlay is dimming the "Add the First Security Key" interface. 
+
+In the status bar, and the top of the page, the network label changed from 5G to 5GUW.
 [00:04:40.199] The prompt "Apple Account. Add Security Keys. Insert and activate your first security key. If you have a compatible NFC key, bring it near the top of this iPhone." slid up in to view.
 
 At the time, a brand new YubiKey continues to be inserted in to the iPhone's USB-C port.
-[00:04:40.199] Apple card sliding up into view
-[00:05:50.128] Open website prompt
-[00:05:50.187] The notification "Website NFC Tag Open "my.yubico.com" in Safari" slid down in to view.
-[00:05:56.926] The Safari notification slid up out of view
-[00:06:24.840] At this time, a brand new YubiKey continues to be inserted in to the iPhone's USB-C port.
-[00:06:25.201] Open website prompt
-[00:06:25.335] Again, the notification "Website NFC Tag Open "my.yubico.com" in Safari" slid down in to view.
-[00:06:31.962] Again, the Safari notification slid up out of view
+[00:04:40.627] Again, the “Add the First Security Key” is now displayed with a semi-transparent black scrim overlay, and the Apple Account bottom sheet is presented in the foreground. 
+
+Note that a physical NFC-enabled USB-C security key has been inserted into the iPhone's USB-C port, at least since the first instance of the Apple Account bottom sheet being displayed at timestamp 00:00:01.572.
+[00:05:50.128] After remaining in a static state for 69 seconds, the interface was interrupted by a notification banner. 
+•	The notification banner slid downward from the top edge of the screen, and was composed of the following elements:
+o	Left side icon: an NFC icon, white radio waves shape over a black background.
+o	Primary Heading: “Website NFC Tag” in black bold normal-sized letters.
+o	Message: “Open ‘my.yubico.com’ in Safari” in black normal-sized letters.
+o	Time: “now” in the upper right of the banner, in small-sized gray letters.
+o	Right side icon: immediately below the time, a small square with rounded corners Safari icon.
+
+[00:05:56.926] The notification slid up out of view.
+[00:06:25.199] Again, the notification "Website NFC Tag Open "my.yubico.com" in Safari" is sliding down in to view.
+[00:06:31.991] Again, the notification is sliding up out of view.
+[00:06:38.168] At the top of the screen, in the status bar, the signal strength decreased from two to one active bar. The network label continues as 5GUW.
 [00:06:38.198] Signal strength decreased from two to one active bar. Still 5GUW
-[00:06:38.495] Control Center swiped down into view
-[00:06:38.826] Screen brightness down to 95% from the 100% that was set at timestamp 00:01:04.543
+[00:06:38.495] The Control Center was swiped down into view.
+[00:06:38.826] Screen brightness down to 95% from the 100% that was set at timestamp 00:01:04.727.
+[00:06:38.858] The Control Center shows some changes as compared to the description rendered at timestamp 00:01:03.869:
+1) The signal strength decreased from two to one active bar, and the network label changed from LTE to 5GUW.
+2) The battery charge level decreased from 39% to 37%.
+CONTINUE HERE
+
 [00:06:38.949] I swiped the Control Center in to view. 
 
 The interface shows the Verizon network type as 5GUW. To its left, the signal strength icon shows one bar solid white and the other three gray. Inside the communication widget, the bright green colored cell icon shows one bar solid white and the other three light green.
