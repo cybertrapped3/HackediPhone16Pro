@@ -1,48 +1,46 @@
+EXHIBIT 2025-04-27_04-51-32 - A
+FILE NAME
+2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4
+MEDIA TYPE
+Video
+DATE AND TIME
+04/27/2025 04:51:32
+FILE SHA256
+d5d7404a55c3142345a126ab9e72bf28d15811feb112ede1cb89b76ebb6574fb
+PURPOSE
+TODO
+DESCRIPTION
 [00:00:00.000] The screen recording begins with the expanded Media Player View of the iOS Control Center interface. Unlike the previous screen recordings, this recording does not begin with the primary Control Center interface. Instead, it opens directly with the expanded Media Player View, which is accessed through an extended downward swipe gesture within Control Center.
-
-This is the first recording in the series in which the primary Control Center layout is not visible at the beginning of the recording. The user's familiarity with initiating screen recordings appears to be limited to locating and activating the Screen Recording button within this particular interface view.
-
-The interface occupies substantially the entire display and features a status area at the top, status indicators, the expanded Media Player View, and a vertical column of interface icons positioned along the right edge.
-
+This is the first recording in the series in which the primary Control Center layout is not visible at the beginning of the recording. The user's familiarity with initiating screen recordings is limited to locating and activating the Screen Recording button within this particular interface view.
+The expanded Media Player View of the Control Center interface occupies substantially the entire display and features a status area at the top, status indicators, the expanded Media Player View, and a vertical column of interface icons positioned along the right edge.
 Status Area
-
--At the top of the display, the following elements are visible:
---A plus (+) symbol positioned in the upper-left corner.
---The Dynamic Island, centered along the top edge of the display. A solid red circular indicator is visible toward its left side, consistent with the iOS screen-recording status indicator.
---A power symbol positioned in the upper-right corner.
+•	At the top of the display, the following elements are visible:
+o	A plus (+) symbol positioned in the upper-left corner.
+o	The Dynamic Island, centered along the top edge of the display. A solid red circular indicator is visible toward its left side, consistent with the iOS screen-recording status indicator.
+o	A power symbol positioned in the upper-right corner.
 
 Immediately below this area, two additional status indicators are displayed:
-
--Cellular network: Positioned on the left, showing a signal-strength indicator with two active white bars and two inactive gray bars, accompanied by the network carrier and connection type, identified as Verizon LTE.
--Battery: Positioned on the right, displaying a remaining battery level of 39%.
-
+•	Cellular network: Positioned on the left, showing a signal-strength indicator with two active white bars and two inactive gray bars, accompanied by the network carrier and connection type, identified as Verizon LTE.
+•	Battery: Positioned on the right, displaying a remaining battery level of 39%.
 Expanded Media Player View
-
 The primary feature of the displayed interface is the Media Player View, which contains an iPod-style media player graphic displaying the text "Not Playing," indicating that no media is currently playing.
-
 Along the right edge of the display, a vertical column of three interface icons is visible:
-
--A black heart symbol positioned at the top.
--A white musical note symbol positioned in the middle, indicating that the Media Player View is the currently selected interface.
--A black wireless transmission symbol positioned at the bottom.
-
+•	A black heart symbol positioned at the top.
+•	A white musical note symbol positioned in the middle, indicating that the Media Player View is the currently selected interface.
+•	A black wireless transmission symbol positioned at the bottom.
 The white appearance of the musical note, in contrast to the two black icons surrounding it, visually distinguishes the active Media Player View from the other available interface views.
 [00:00:00.692] The Control Center was swiped up out of view.
 [00:00:00.868] At the top of the screen, the status bar appears garbled as the Control Center is fading out of view. 
-
-SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-00-00_868 - Status Bar Left Side Garbled Start.png"
+TODO: SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-00-00_868 - Status Bar Left Side Garbled Start.png"
 [00:00:01.110] The status bar continues to exhibit a visual rendering anomaly affecting the system time and the silent-mode phone icon. Both elements appear to be duplicated, with two overlapping instances of each displayed at slightly different positions and in subtly different sizes. The resulting superimposition creates a distorted, garbled appearance, making the status bar elements appear visually misaligned rather than clearly rendered.
-
-(SCREESHOT: Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-00-01_110 - Status Bar Rendering Anomaly – Duplicated Time and Silent-Mode Icon.png)
-[00:00:01.495] This is the last frame that displays the duplicated  and overlapping system time and silent-mode phone icon in the status.
-
-SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-00-01_495 - Status Bar Left Side Garbled Last Frame.png"
+TODO: SCREESHOT: Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-00-01_110 - Status Bar Rendering Anomaly – Duplicated Time and Silent-Mode Icon.png
+[00:00:01.495] This is the last frame that displays the duplicated and overlapping system time and silent-mode phone icon in the status.
+TODO: SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-00-01_495 - Status Bar Left Side Garbled Last Frame.png"
 [00:00:01.528] This is the first frame that displays a normal status bar, which is spanning the uppermost portion of the display from left to right composed of the following elements:
 •	Time: Displays the local time as 4:51. Positioned to its right is the silent mode icon.
 •	Dynamic Island: The Dynamic Island is centered at the top of the display. A solid red circular indicator is visible toward its left side, consistent with the iOS screen-recording status indicator.
 •	Connectivity & Power: The Signal Strength icon displays two active white bars and two inactive gray bars, accompanied by the adjacent network label LTE. On the far right, the battery icon is partially filled, displaying the numeric charge level 39 centered within the housing.
-
-SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-00-01_528 - Status Bar Left Side Ungarbled First Frame.png"
+TODO: SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-00-01_528 - Status Bar Left Side Ungarbled First Frame.png"
 [00:00:01.572] The post-passcode authentication "Add the First Security Key" interface is displaying.
 •	The post-passcode authentication screen titled “Add the First Security Key” is displayed, with a semi-transparent black scrim overlay and an Apple Account bottom sheet presented in the foreground:
 o	The background interface consists of two primary sections:
@@ -54,7 +52,7 @@ o	The background interface consists of two primary sections:
 o	A semi-transparent black overlay covers the background interface.
 o	The overlay dims the underlying interface by approximately 40%.
 o	The scrim visually establishes the bottom sheet as the active foreground element while keeping the background interface partially visible.
-•	The Apple Account foreground Bottom Sheet is organized into two primary sections:
+•	The Apple Account Bottom Sheet in the foreground is organized into two primary sections:
 o	Upper Section (Header)
 	Heading: “Apple Account,” displayed at the top of the bottom sheet.
 	Close Control: A circular close icon positioned adjacent to the heading, providing a means to dismiss the bottom sheet.
@@ -65,7 +63,6 @@ o	Main Content Section
 	Primary Heading: “Add Security Keys,” displayed in large, bold, black lettering and horizontally centered.
 	Explanatory Text: The following instructional text appears beneath the heading:
 •	“Insert and activate your first security key. If you have a compatible NFC key, bring it near the top of this iPhone.”
-
 At this time, a brand-new YubiKey that had never previously been used or configured is inserted into the iPhone's USB-C port.
 [00:01:03.407] The Control Center is swiped down into view.
 [00:01:03.869] The Control Center Interface is displaying.
@@ -75,7 +72,7 @@ Status Area
 o	A plus ("+") symbol positioned in the upper-left corner.
 o	The Dynamic Island is centered at the top of the display. A solid red circular indicator is visible toward its left side, consistent with the iOS screen-recording status indicator.
 o	A power symbol positioned in the upper-right corner.
-Immediately below the status area are:
+•	Immediately below the status area are:
 o	A cellular network status indicator positioned on the left, displaying a signal strength icon consisting of two active white bars and two inactive gray bars, accompanied by the network carrier and type as Verizon LTE.
 o	A battery indicator positioned on the right displaying a battery level of 39%.
 The Connectivity Module
@@ -131,16 +128,15 @@ o	A wireless transmission symbol (Connectivity group).
 [00:01:04.727] The level of the screen brightness was increased from 85% to 100%.
 [00:01:05.585] The Control Center was swiped out of view.
 [00:01:06.113] The post-passcode authentication "Add the First Security Key" interface is displaying.
-
 The interface appears without change as compared to the description rendered at timestamp 00:00:01.572.
 [00:01:52.832] The Apple Account Bottom Sheet is sliding down out of view.
 [00:01:52.866] The prompt to Add Security Keys slid down out of view, and the scrim overlay is fading out.
 [00:01:53.063] The "Add the First Security Key" interface has a large blank space.
-[00:01:53.360] The Status Bar disappears completely. To fully appreciate the video's frame, look at SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_360 - Add the First Security Key - Status Bar Icons Disappear.png"
+[00:01:53.360] The Status Bar disappears completely. To fully appreciate the video's frame, look at TODO: SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_360 - Add the First Security Key - Status Bar Icons Disappear.png"
 [00:01:53.448] The status bar is fading back into view
 [00:01:53.690] The Status Bar slowly faded back in to view.
 
-SCREENSHOTS: 
+TODO: SCREENSHOTS: 
 Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_426 - Add the First Security Key - Status Bar Fading Into View FRAME 6802.png
 Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_459 - Add the First Security Key - Status Bar Fading Into View FRAME 6804.png
 Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_492 - Add the First Security Key - Status Bar Fading Into View FRAME 6806.png
@@ -152,19 +148,15 @@ Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM
 Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_690 - Add the First Security Key - Status Bar Faded Into View FRAME 6818.png
 [00:01:53.756] The system dialog "Can't Add This Security Key. Try again with a different security key. Learn More. OK" is fading into view.
 [00:02:40.097] Although it is presumed that the “OK” button was tapped, the screen recording provides no visual indication of what triggered the notification to disappear.
-
-In other words, unlike the previous instance in which an attempt was made to add the security keys and the same notification appeared (see screen recording “2025-04-27_04-25-12_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-25-12_1.MP4” at timestamp 00:02:30.850), which shows the “Learn More” button being tapped, the current screen recording does not show either the “Learn More” or “OK” button changing color to indicate that it was tapped before the notification disappears from view.
+In other words, unlike the previous instance in which an attempt was made to add the security keys and the same notification appeared (see screen recording “2025-04-27_04-25-12_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-25-12_1.MP4” at timestamp 00:02:30.850), TODO: which shows the “Learn More” button being tapped, the current screen recording does not show either the “Learn More” or “OK” button changing color to indicate that it was tapped before the notification disappears from view.
 [00:02:40.381] The "Add the First Security Key" interface has a large blank space.
-[00:02:40.584] Sudden Change in the Layout, Positioning, and Size of the “Add the First Security Key” Interface
-
+[00:02:40.584] Sudden Change in the Layout, Positioning, and Size of the “Add the First Security Key” Interface.
 Additional interface content appears, accompanied by noticeable changes in the positioning and dimensions of the existing padlock icon and heading.
-
 The padlock icon becomes noticeably larger, increasing from slightly more than 4 to slightly more than 6 grid squares in width, and from slightly more than 7 to slightly more than 9 grid squares in height.
 The padlock shifts approximately 2 grid squares downward and 1 grid square to the left.
 The heading shifts approximately 6 grid squares downward, while its horizontal position remains unchanged.
 The heading's measured dimensions remain approximately the same, despite its substantial downward displacement.
 Additional interface content appears at the same time as these changes.
-
 •	The additional content is organized into two distinct sections: 
 o	Introductory information: 
 	Immediately below the primary heading, the interface displays the following explanatory text:
@@ -173,22 +165,16 @@ o	Introductory information:
 o	Actionable buttons: At the bottom of the interface, two action buttons are displayed:
 	Primary button – “Try Again”: A prominent blue button with white lettering, spanning almost the entire width of the interface.
 	Secondary button – “Set Up Later”: A borderless button with blue lettering, positioned beneath the primary button. It is only partially visible in the screenshot.
-
-SCREENSHOTS: 
-
+TODO: SCREENSHOTS: 
 - Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller Grid.png
-
 - Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_591 - Add the First Security Key - Padlock and Heading Larger Grid.png
 [00:02:42.252] Try Again was tapped.
 [00:02:42.352] The background of the "Try Again" button changed color from blue to gray, and the text was replaced by a spinning wheel.
 [00:02:43.044] The additional content that had appeared at timestamp 00:02:40.584 disappeared (explanatory text, link and buttons), and the padlock icon and heading where resized and repositioned as these appeared before the additional content appeared (when the interface was almost blank).
-
-SCREENSHOTS: 
-
+TODO: SCREENSHOTS: 
 - Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller.png
 [00:02:43.143] The Apple Account bottom sheet is sliding up into view. As the bottom sheet moves up, an overlay is dimming the "Add the First Security Key" interface.
 [00:02:43.572] The “Add the First Security Key” is now displayed with a semi-transparent black scrim overlay, and the Apple Account bottom sheet is presented in the foreground:
-
 •	The Apple Account Bottom Sheet in the foreground is organized into two primary sections:
 o	Upper Section (Header)
 	Heading: “Apple Account,” displayed at the top of the bottom sheet.
@@ -200,43 +186,32 @@ o	Main Content Section
 	Primary Heading: “Add Security Keys,” displayed in large, bold, black lettering and horizontally centered.
 	Explanatory Text: The following instructional text appears beneath the heading:
 •	“Insert and activate your first security key. If you have a compatible NFC key, bring it near the top of this iPhone.”
-
 Note that a physical NFC-enabled USB-C security key is already inserted into the iPhone's USB-C port, located along the bottom edge of the device.
 [00:02:52.166] Signal strength decreased from two to one active bar.
-[00:03:13.192] Signal strength increased from one to two active bars
+[00:03:13.192] Signal strength increased from one to two active bars.
 [00:04:35.560] About 107 seconds later, the prompt "Add Security Keys" is sliding down out of view.
 [00:04:35.731] The dark overlay has faded out of view, and the "Add the First Security Key" is back to the almost blank state.
 
-SCREENSHOTS: 
-
+TODO: SCREENSHOTS: 
 - Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller.png
 [00:04:36.248] Again, a sudden change in the layout, positioning, and size of the “Add the First Security Key” Interface, along with the additional content as described at timestamp 00:02:40.584.
-
-SCREENSHOTS: 
-
+TODO: SCREENSHOTS: 
 - Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_591 - Add the First Security Key - Padlock and Heading Larger.png
 [00:04:36.379] The status bar suddenly disappeared.
-
-SCREENSHOT: 
-
+TODO: SCREENSHOT: 
 "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_360 - Add the First Security Key - Status Bar Icons Disappear.png"
 [00:04:36.450] As it happened before at timestamp 00:01:53.690, the status bar is fading back into view.
 [00:04:39.242] Try Again was tapped.
 [00:04:39.341] The background of the "Try Again" button changed color from blue to gray, and the text was replaced by a spinning wheel.
 [00:04:39.882] In the status bar, and the top of the page, the network label changed from LTE to 5G.
 [00:04:40.067] Again, the additional content that had appeared at timestamp 00:02:40.584 disappeared (explanatory text, link and buttons), and the padlock icon and heading where resized and repositioned as these appeared before the additional content appeared (when the interface was almost blank).
-
-SCREENSHOTS: 
-
+TODO: SCREENSHOTS: 
 - Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller.png
 [00:04:40.165] The Apple Account bottom sheet is sliding up into view. As the bottom sheet moves up, an overlay is dimming the "Add the First Security Key" interface. 
-
 In the status bar, and the top of the page, the network label changed from 5G to 5GUW.
 [00:04:40.199] The prompt "Apple Account. Add Security Keys. Insert and activate your first security key. If you have a compatible NFC key, bring it near the top of this iPhone." slid up in to view.
-
 At the time, a brand new YubiKey continues to be inserted in to the iPhone's USB-C port.
 [00:04:40.627] Again, the “Add the First Security Key” is now displayed with a semi-transparent black scrim overlay, and the Apple Account bottom sheet is presented in the foreground. 
-
 Note that a physical NFC-enabled USB-C security key has been inserted into the iPhone's USB-C port, at least since the first instance of the Apple Account bottom sheet being displayed at timestamp 00:00:01.572.
 [00:05:50.128] After remaining in a static state for 69 seconds, the interface was interrupted by a notification banner. 
 •	The notification banner slid downward from the top edge of the screen, and was composed of the following elements:
@@ -251,10 +226,10 @@ o	Right side icon: immediately below the time, a small square with rounded corne
 [00:06:38.168] At the top of the screen, in the status bar, the signal strength decreased from two to one active bar. The network label continues as 5GUW.
 [00:06:38.495] The Control Center was swiped down into view.
 [00:06:38.826] Screen brightness down to 95% from the 100% that was set at timestamp 00:01:04.727.
-[00:06:38.858] As compared to the description rendered at timestamp 00:01:03.869, the Control Center shows the following changes :
-1) The signal strength decreased from two to one active bar, and the network label changed from LTE to 5GUW.
-2) The battery charge level decreased from 39% to 37%.
-3) Inside the Connectivity group, the bright-green cell icon, shows the signal strength decreased from two to one active bars.
+[00:06:38.858] As compared to the description rendered at timestamp 00:01:03.869, the Control Center shows the following changes:
+1.	The signal strength decreased from two to one active bar, and the network label changed from LTE to 5GUW.
+2.	The battery charge level decreased from 39% to 37%.
+3.	Inside the Connectivity group, the bright-green cell icon, shows the signal strength decreased from two to one active bars.
 [00:06:39.965] The Control Center was swiped up out of view.
 [00:06:40.163] As the Control Center fades out of view, the "Apple Account" bottom sheet is sliding down out of view. Simultaneously, the cellular signal indicator increases from one to two bars, while the network indicator continues to display "5G UW."
 [00:06:40.394] The "Add the First Security Key" interface is almost blank.
@@ -265,29 +240,17 @@ o	Right side icon: immediately below the time, a small square with rounded corne
 [00:07:31.729] The screen registered a hardware input when the side/power button was pressed on the right side of the device, prompting the power HUD—rendered as a black, vertically oriented, thin elongated capsule—to appear dynamically along the right margin of the display.
 [00:07:31.795] The power-off and emergency call interface are missing from the end of this screen recording. In a screen recording captured days later (filename: "2025-04-29_09-25-18_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-29-2025 09-25-18_1.MP4"), the interface properly displayed as the same process was followed (described at timestamp 00:07:31.729).
 [00:07:31.795] HIGHLIGHTS: 
-
 During this screenrecording I observed more than one anomaly. I list my observation below: 
-
 1) During this screenrecording, the Status bar behaved anomalously more than once. The screenshots listed below illustrate the incidents: 
-
     a) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-00-01_110 - status bar time twice different sizes jumbled.png"
-
     b) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_361 - add security keys out and Status Bar disappears completely.png"
-
     c) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-06-40_532 - Switching apps missing their own status bar.png" (perhaps this is the correct behavior of the status bar, but then the screenrecordings I captured shows many instances in which more than one status bar is in view as I switched, maximized, or minimized apps)
-
 I think that the status bar disappearing completely before an apparent system notification that states the keys could not be added is a compelling sign that the phone was hacked and was being controlled remotely. 
-
-2) The fact that the user increased the level of the screen brightness from 85% to 100% at the video's timestamp 00:01:04.727 is telling that the user was presented with a darker screen than what a properly functioning system truly renders at 85%. For example, in the first captured screen recording, the screen brightness level is all the way down, and from the diverse interaction with the device's interfaces, we can inferred the user had no problem viewing the screen at that level. 
-
+2) The fact that the user increased the level of the screen brightness from 85% to 100% at the video's timestamp 00:01:04.727 is telling that the user was presented with a darker screen than what a properly functioning system truly renders at 85%. For example, in the first captured screen recording, the screen brightness level is all the way down, and from the diverse interaction with the device's interfaces, we can infer the user had no problem viewing the screen at that level. 
 Then, on screen recording with filename "2025-04-27_04-23-04_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-23-04_1.MP4", we see the opening scene with the Control Center showing the level of the screen brightness at 20%. At the end of the screen recording, the Control Center again shows the same 20% screen brightness level. 
-
-It is important to point out that in a previous screen recording where the same process is capture (i.e., adding a security key, filename "2025-04-27_04-25-12_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-25-12_1.MP4 "), at timestamp 00:02:09.825, the "The screen brightness control shows the level almost to the bottom" after having been at 20% up. The level decreased was unexplained. In that screen recording, the user also had to increased the screen brightness level all the way up.
-
+It is important to point out that in a previous screen recording where the same process is capture (i.e., adding a security key, filename "2025-04-27_04-25-12_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-25-12_1.MP4 "), at timestamp 00:02:09.825, the "The screen brightness control shows the level almost to the bottom" after having been at 20% up. The level decreased was unexplained. In that screen recording, the user also had to increase the screen brightness level all the way up.
 So, why in this video the user also needs to increase the screen brightness to such a level? I am the user, and I recall that under the same conditions, I was parked in my van, and laying down in the cargo area, same conditions as the previous screen recordings, but the screen inexplicably was very dark. I could not distinguish very well.
-
 3) At timestamp 00:01:53.360, the status bar suddenly disappears. To fully appreciate the video's frame, look at SCREENSHOT: "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_360 - Add the First Security Key - Status Bar Icons Disappear.png"
-
 Then, the status bar slowly faded back into view. SCREENSHOTS: 
 Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_426 - Add the First Security Key - Status Bar Fading Into View FRAME 6802.png
 Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_459 - Add the First Security Key - Status Bar Fading Into View FRAME 6804.png
@@ -298,72 +261,44 @@ Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM
 Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_624 - Add the First Security Key - Status Bar Fading Into View FRAME 6814.png
 Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_657 - Add the First Security Key - Status Bar Fading Into View FRAME 6816.png
 Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-53_690 - Add the First Security Key - Status Bar Faded Into View FRAME 6818.png
-
 4) At timestamp 00:02:40.097: Although it is presumed that the “OK” button was tapped, the screen recording provides no visual indication of what triggered the notification to disappear.
-
 In other words, unlike the previous instance in which an attempt was made to add the security keys and the same notification appeared (see screen recording “2025-04-27_04-25-12_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-25-12_1.MP4” at timestamp 00:02:30.850), which shows the “Learn More” button being tapped, the current screen recording does not show either the “Learn More” or “OK” button changing color to indicate that it was tapped before the notification disappears from view.
-
 5) [00:02:40.584] – Sudden Change in the Layout, Positioning, and Size of the “Add the First Security Key” Interface
-
 At approximately 00:02:40.584, the previously displayed, nearly blank “Add the First Security Key” interface undergoes a sudden and visually significant change. Additional interface content appears, accompanied by noticeable changes in the positioning and dimensions of the existing padlock icon and heading.
-
 A comparison of the two consecutive screenshots reveals that this is not simply a matter of additional content appearing within an otherwise unchanged interface. The padlock icon and heading also change in size and vertical position, giving the appearance that the original interface has been replaced or re-rendered with a differently scaled and positioned version.
-
 Measurements taken using the superimposed grid in the screenshots reveal the following differences:
-
 1. Previously displayed, nearly blank interface (00:02:40.558)
-
 Padlock position: Approximately 21 grid squares from the top edge and 28 grid squares from the left edge.
 Padlock dimensions: Slightly more than 4 grid squares wide and slightly more than 7 grid squares tall.
 Heading position: Approximately 32 grid squares from the top edge and 15 grid squares from the left edge.
 Heading dimensions: Approximately 30 grid squares wide and 10 grid squares tall.
-
 2. Interface after additional content appears (00:02:40.591)
-
 Padlock position: Approximately 23 grid squares from the top edge and 27 grid squares from the left edge.
 Padlock dimensions: Slightly more than 6 grid squares wide and slightly more than 9 grid squares tall.
 Heading position: Approximately 38 grid squares from the top edge and 15 grid squares from the left edge.
 Heading dimensions: Approximately 30 grid squares wide and 10 grid squares tall.
-
 3. Significance of the observed changes
-
 The comparison demonstrates several simultaneous changes:
-
 The padlock icon becomes noticeably larger, increasing from slightly more than 4 to slightly more than 6 grid squares in width, and from slightly more than 7 to slightly more than 9 grid squares in height.
 The padlock shifts approximately 2 grid squares downward and 1 grid square to the left.
 The heading shifts approximately 6 grid squares downward, while its horizontal position remains unchanged.
 The heading's measured dimensions remain approximately the same, despite its substantial downward displacement.
 Additional interface content appears at the same time as these changes.
-
 Taken together, these simultaneous visual changes indicate that the interface underwent more than a simple content addition. The existing visual elements were also repositioned and, in the case of the padlock, substantially enlarged. The resulting screen appears to have a different layout and visual scale from the nearly blank interface displayed immediately beforehand.
-
 SCREENSHOTS listed below can help an analytic eye better appreciate this anomaly: 
-
 LATEST SCREENSHOTS UPLAODED TO GITHUB: 
-
 SCREENSHOTS: 
-
 - Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller.png
-
 - Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_558 - Add the First Security Key - Padlock and Heading Smaller Grid.png
-
 - Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_591 - Add the First Security Key - Padlock and Heading Larger.png
 
 - Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_591 - Add the First Security Key - Padlock and Heading Larger Grid.png
-
 ORIGINAL AND MISSING SCREENSHOTS
-
     a) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_559 - Add the First Security Key content by itself.png"
-
     b) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-40_592 - Add the First Security Key and padlock moved and larger.png"
-
     c) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-02-43_044 - Add the First Security Key and padlock back up smaller.png"
-
     d) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-04-36_248 - Add the First Security Key and padlock down and larger.png"
-
 3) The screen brightness level control accessible through the Control Center changed on its own from what I had set it to. At TIMESTAMP # I set it to 100%, and as I am about to stop recording the screen, TIMESTAMP 00:
 06:38.949, the level appears changed to about 95%. View the screenshots listed below to compare both states (keep in mind I am recording the screen, and after I had set the level at 100%, I do not interact with it again. I became aware of the change while preparing for this filing):
-
     a) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-01-04_616 - Control Center Screen Brigthness Set 100 Percent.png"
-
     b) "Capture_2025-04-27_04-51-32_New iPhone 16 Pro Hacked During Verizon Instore eSIM Activation_ScreenRecording_04-27-2025 04-51-32_1.MP4_00-06-38_949 - Control Center Screen Brightness Level changed itself.png"
